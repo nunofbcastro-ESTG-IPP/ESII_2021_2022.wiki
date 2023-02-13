@@ -1,0 +1,9 @@
+| Data | Hora Inicial | Hora Final | Presenças | Resumo |
+| ------ | ------ | ------ | ------ | ------ |
+| 07/01/2022  |  21:13 |  21:36 | <ul><li>- [x] @8200586 </li><li>- [x] @8200591 </li><li>- [x] @8200592 </li><li>- [x] @8200595 </li></ul> | Revisão dos conteúdos realizados na Sprint#2. |
+| 15/01/2022  |  14:30 |  15:05 | <ul><li>- [x] @8200586 </li><li>- [x] @8200591 </li><li>- [x] @8200592 </li><li>- [x] @8200595 </li></ul> | Criação da nova sprint para a realização do módulo de custos e estudo do esforço para a mesma <ul><li> Nova abordagem quanto à gestão dos branches </li><li> Criação da nova sprint para a realização do módulo de custos e estudo do esforço para a mesma </li><li> Planear melhor o esforço de cada issue associando peso às mesmas </li></ul> |
+| 19/01/2022  |  12:00 |  12:32 | <ul><li>- [x] @8200586 </li><li>- [x] @8200591 </li><li>- [x] @8200592 </li><li>- [x] @8200595 </li></ul> | Revisão dos conteúdos realizados na Sprint#4 e planeamento da próxima Sprint. |
+| 21/01/2022  |  22:40 |  23:18 | <ul><li>- [x] @8200586 </li><li>- [x] @8200591 </li><li>- [x] @8200592 </li><li>- [x] @8200595 </li></ul> | Revisão dos conteúdos realizados na Sprint#4 e planeamento do relatório. |
+
+
+As reuniões foram realizadas no grupo do teams : [Link para entrar no grupo](https://teams.microsoft.com/dl/launcher/launcher.html?url=%2F_%23%2Fl%2Fteam%2F19%3AFxhqIg33XmqpJikKmUf_wma4y-BfQcV90Z85u-3WWKE1%40thread.tacv2%2Fconversations%3FgroupId%3Db004fd8b-7d88-4fb6-8e2a-9d0e4bd08585%26tenantId%3Dd51de596-45a0-4aa5-a0d8-47d1c958aa32&type=team&deeplinkId=8ea7b5f4-ba04-484c-8de8-785671edd866&directDl=true&msLaunch=true&enableMobilePage=true&suppressPrompt=true)
